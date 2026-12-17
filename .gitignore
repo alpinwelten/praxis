@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+
+# Originalunterlagen gehören nicht in dieses öffentliche Repo
+*.pdf
